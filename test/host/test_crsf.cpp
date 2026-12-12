@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 Hainer2001
+//
+// This file is part of SPort2CRSF: https://github.com/Hainer2001/SPort2CRSF
+
 // Host-Test: g++ -std=c++11 -I SPort_ESP32S3 test/host/test_crsf.cpp SPort_ESP32S3/CrsfTelemetry.cpp SPort_ESP32S3/SPortProtocol.cpp
 #include "CrsfTelemetry.h"
 #include <cassert>

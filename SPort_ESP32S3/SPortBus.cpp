@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 Hainer2001
+//
+// This file is part of SPort2CRSF: https://github.com/Hainer2001/SPort2CRSF
+
 #include "SPortBus.h"
 #include <esp_rom_gpio.h>
 #include <esp_timer.h>

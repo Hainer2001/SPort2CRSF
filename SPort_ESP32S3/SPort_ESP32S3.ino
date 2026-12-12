@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 Hainer2001
+//
+// This file is part of SPort2CRSF: https://github.com/Hainer2001/SPort2CRSF
+
 // FrSky Smart.Port Master/Sniffer fuer ESP32-S3 mit CRSF-Telemetrie-Ausgabe (ELRS)
 #include <Arduino.h>
 #include "SPortBus.h"

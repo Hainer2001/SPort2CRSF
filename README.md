@@ -103,3 +103,9 @@ Der gesamte Quellcode liegt im Sketch-Ordner `SPort_ESP32S3/` (PlatformIO nutzt 
 - Erstes Byte nach `7E <ID>` ist nicht `10`/`00` → Signal kollidiert oder Pegel zu schwach.
   Nur Müll → Polarität prüfen (`SPORT_INVERTED`; bei externem Inverter auf `false`).
 - Der Zähler „CRC-Fehler“ ist kumuliert – entscheidend ist das Verhältnis zu „Frames OK“.
+
+## Lizenz
+
+Copyright (c) 2026 Hainer2001
+
+Dieses Projekt steht unter der GNU General Public License v3.0 oder neuer (GPL-3.0-or-later), siehe [LICENSE](LICENSE).
